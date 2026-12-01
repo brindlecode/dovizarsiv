@@ -2,62 +2,13 @@
   "mode": "incremental",
   "range": {
     "start": "2026-11-10",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
-  "comparisons": 186,
-  "exact": 186,
+  "comparisons": 204,
+  "exact": 204,
   "roundingOnly": [],
   "mismatches": [],
-  "missingInCrosscheck": [
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "USD",
-      "field": "cashBuying",
-      "raw": "50.68400000",
-      "rawAsTry": "50.684",
-      "crosscheck": null
-    },
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "USD",
-      "field": "cashSelling",
-      "raw": "50.88710000",
-      "rawAsTry": "50.8871",
-      "crosscheck": null
-    },
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "EUR",
-      "field": "cashBuying",
-      "raw": "55.29590000",
-      "rawAsTry": "55.2959",
-      "crosscheck": null
-    },
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "EUR",
-      "field": "cashSelling",
-      "raw": "55.51740000",
-      "rawAsTry": "55.5174",
-      "crosscheck": null
-    },
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "GBP",
-      "field": "cashBuying",
-      "raw": "66.13300000",
-      "rawAsTry": "66.133",
-      "crosscheck": null
-    },
-    {
-      "sourceDate": "2026-12-01",
-      "currency": "GBP",
-      "field": "cashSelling",
-      "raw": "66.62410000",
-      "rawAsTry": "66.6241",
-      "crosscheck": null
-    }
-  ],
+  "missingInCrosscheck": [],
   "missingInRaw": [],
   "ytlOnlyRows": {
     "notes": [],
@@ -66,7 +17,7 @@
   "counts": {
     "roundingOnly": 0,
     "mismatches": 0,
-    "missingInCrosscheck": 6,
+    "missingInCrosscheck": 0,
     "missingInRaw": 0
   }
 }
