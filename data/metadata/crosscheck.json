@@ -1,11 +1,11 @@
 {
   "mode": "incremental",
   "range": {
-    "start": "2026-11-12",
+    "start": "2026-11-16",
     "end": "2026-12-07"
   },
-  "comparisons": 216,
-  "exact": 216,
+  "comparisons": 192,
+  "exact": 192,
   "roundingOnly": [],
   "mismatches": [],
   "missingInCrosscheck": [],
