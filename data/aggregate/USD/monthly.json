@@ -1,7 +1,7 @@
 {
   "currency": "USD",
   "dateConvention": "determination-date",
-  "lastDate": "2026-12-14",
+  "lastDate": "2026-12-15",
   "months": [
     {
       "key": "1950-01",
@@ -68453,99 +68453,99 @@
     },
     {
       "key": "2026-12",
-      "count": 10,
+      "count": 11,
       "flat": false,
       "fields": {
         "forexBuying": {
-          "count": 10,
+          "count": 11,
           "first": {
             "date": "2026-12-01",
             "value": "50.7466"
           },
           "last": {
-            "date": "2026-12-14",
-            "value": "51.1383"
+            "date": "2026-12-15",
+            "value": "51.1632"
           },
           "min": {
             "date": "2026-12-01",
             "value": "50.7466"
           },
           "max": {
-            "date": "2026-12-14",
-            "value": "51.1383"
+            "date": "2026-12-15",
+            "value": "51.1632"
           },
-          "mean": "50.91382",
-          "changePct": "0.771874371879"
+          "mean": "50.936490909091",
+          "changePct": "0.820941698557"
         },
         "forexSelling": {
-          "count": 10,
+          "count": 11,
           "first": {
             "date": "2026-12-01",
             "value": "50.838"
           },
           "last": {
-            "date": "2026-12-14",
-            "value": "51.2305"
+            "date": "2026-12-15",
+            "value": "51.2554"
           },
           "min": {
             "date": "2026-12-01",
             "value": "50.838"
           },
           "max": {
-            "date": "2026-12-14",
-            "value": "51.2305"
+            "date": "2026-12-15",
+            "value": "51.2554"
           },
-          "mean": "51.00556",
-          "changePct": "0.772060269877"
+          "mean": "51.028272727273",
+          "changePct": "0.821039379991"
         },
         "cashBuying": {
-          "count": 10,
+          "count": 11,
           "first": {
             "date": "2026-12-01",
             "value": "50.7111"
           },
           "last": {
-            "date": "2026-12-14",
-            "value": "51.1025"
+            "date": "2026-12-15",
+            "value": "51.1274"
           },
           "min": {
             "date": "2026-12-01",
             "value": "50.7111"
           },
           "max": {
-            "date": "2026-12-14",
-            "value": "51.1025"
+            "date": "2026-12-15",
+            "value": "51.1274"
           },
-          "mean": "50.87817",
-          "changePct": "0.771823131425"
+          "mean": "50.900827272727",
+          "changePct": "0.820924807389"
         },
         "cashSelling": {
-          "count": 10,
+          "count": 11,
           "first": {
             "date": "2026-12-01",
             "value": "50.9143"
           },
           "last": {
-            "date": "2026-12-14",
-            "value": "51.3073"
+            "date": "2026-12-15",
+            "value": "51.3322"
           },
           "min": {
             "date": "2026-12-01",
             "value": "50.9143"
           },
           "max": {
-            "date": "2026-12-14",
-            "value": "51.3073"
+            "date": "2026-12-15",
+            "value": "51.3322"
           },
-          "mean": "51.08205",
-          "changePct": "0.771885305307"
+          "mean": "51.104790909091",
+          "changePct": "0.820791015491"
         }
       },
       "closingSelling": {
-        "date": "2026-12-14",
-        "value": "51.2305"
+        "date": "2026-12-15",
+        "value": "51.2554"
       },
-      "closingChangePct": "0.825807061083"
+      "closingChangePct": "0.874812294212"
     }
   ]
 }
