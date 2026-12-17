@@ -1,12 +1,12 @@
 {
   "currency": "USD",
   "dateConvention": "determination-date",
-  "lastDate": "2026-12-16",
+  "lastDate": "2026-12-17",
   "allTime": {
     "forexBuying": {
       "max": {
-        "date": "2026-12-16",
-        "value": "51.1883"
+        "date": "2026-12-17",
+        "value": "51.2131"
       },
       "min": {
         "date": "1950-01-02",
@@ -15,8 +15,8 @@
     },
     "forexSelling": {
       "max": {
-        "date": "2026-12-16",
-        "value": "51.2805"
+        "date": "2026-12-17",
+        "value": "51.3053"
       },
       "min": {
         "date": "1950-01-02",
@@ -25,8 +25,8 @@
     },
     "cashBuying": {
       "max": {
-        "date": "2026-12-16",
-        "value": "51.1525"
+        "date": "2026-12-17",
+        "value": "51.1772"
       },
       "min": {
         "date": "1990-01-08",
@@ -35,8 +35,8 @@
     },
     "cashSelling": {
       "max": {
-        "date": "2026-12-16",
-        "value": "51.3575"
+        "date": "2026-12-17",
+        "value": "51.3823"
       },
       "min": {
         "date": "1990-01-08",
