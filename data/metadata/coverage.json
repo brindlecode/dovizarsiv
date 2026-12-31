@@ -1,74 +1,74 @@
 {
   "dateConvention": "determination-date",
   "dayPagesStart": "2000-01-01",
-  "lastDate": "2026-12-30",
-  "lastSourceDate": "2026-12-31",
-  "determinationDays": 19328,
+  "lastDate": "2026-12-31",
+  "lastSourceDate": "2027-01-04",
+  "determinationDays": 19329,
   "currencies": {
     "USD": {
       "forexBuying": {
         "first": "1950-01-02",
-        "last": "2026-12-30",
-        "count": 19328
+        "last": "2026-12-31",
+        "count": 19329
       },
       "forexSelling": {
         "first": "1950-01-02",
-        "last": "2026-12-30",
-        "count": 19328
+        "last": "2026-12-31",
+        "count": 19329
       },
       "cashBuying": {
         "first": "1990-01-02",
-        "last": "2026-12-30",
-        "count": 9226
+        "last": "2026-12-31",
+        "count": 9227
       },
       "cashSelling": {
         "first": "1990-01-02",
-        "last": "2026-12-30",
-        "count": 9226
+        "last": "2026-12-31",
+        "count": 9227
       }
     },
     "EUR": {
       "forexBuying": {
         "first": "1998-12-31",
-        "last": "2026-12-30",
-        "count": 6979
+        "last": "2026-12-31",
+        "count": 6980
       },
       "forexSelling": {
         "first": "1998-12-31",
-        "last": "2026-12-30",
-        "count": 6979
+        "last": "2026-12-31",
+        "count": 6980
       },
       "cashBuying": {
         "first": "2001-12-31",
-        "last": "2026-12-30",
-        "count": 6233
+        "last": "2026-12-31",
+        "count": 6234
       },
       "cashSelling": {
         "first": "2001-12-31",
-        "last": "2026-12-30",
-        "count": 6233
+        "last": "2026-12-31",
+        "count": 6234
       }
     },
     "GBP": {
       "forexBuying": {
         "first": "1950-01-02",
-        "last": "2026-12-30",
-        "count": 19328
+        "last": "2026-12-31",
+        "count": 19329
       },
       "forexSelling": {
         "first": "1950-01-02",
-        "last": "2026-12-30",
-        "count": 19328
+        "last": "2026-12-31",
+        "count": 19329
       },
       "cashBuying": {
         "first": "1990-01-02",
-        "last": "2026-12-30",
-        "count": 9226
+        "last": "2026-12-31",
+        "count": 9227
       },
       "cashSelling": {
         "first": "1990-01-02",
-        "last": "2026-12-30",
-        "count": 9226
+        "last": "2026-12-31",
+        "count": 9227
       }
     }
   }
